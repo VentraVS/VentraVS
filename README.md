@@ -5,7 +5,7 @@
 
 ### 🌈 About Me
 
-Hey! I'm a 2nd-year B.Tech student juggling sem deadlines, debugging errors, and doodling in the margins of my notes 👀✏️  
+Hey! I'm a 3rd-year B.Tech student juggling sem deadlines, debugging errors, and doodling in the margins of my notes 👀✏️  
 Coding during the day, sketching at night – I'm all about **creativity + logic** 😉💻🎨
 
 - ✍️ Passionate about: Web dev, design, and digital art
